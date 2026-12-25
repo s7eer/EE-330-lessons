@@ -1,9 +1,9 @@
 This site contains the following open-source software and fonts.
 
 ------------------------------------------------------------------------------
-@fontsource-variable/stix-two-text 5.3.1, OFL-1.1
+@fontsource/ibm-plex-sans 5.3.1, OFL-1.1
 
-Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts) STIXTwoText-Italic[wght].ttf: Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)
+Copyright 2019 IBM Corp. All rights reserved. IBMPlexSans-Italic[wdth,wght].ttf: Copyright 2019 IBM Corp. All rights reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
